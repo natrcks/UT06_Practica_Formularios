@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>VideoSystem - Práctica UT06</title>
+</head>
+<body>
+    <h1>VideoSystem - UT06</h1>
+
+    <h2>Crear Producción</h2>
+    <form id="formCrear">
+    <input type="text" id="titulo" placeholder="Título" required>
+
+    <select id="tipo">
+        <option value="movie">Película</option>
+        <option value="serie">Serie</option>
+    </select>
+
+    <input type="text" id="directorCrear" placeholder="Director">
+
+    <input type="text" id="actoresCrear" placeholder="Actores (separados por coma)">
+
+    <button type="submit">Crear</button>
+    </form>
+
+    <h2>Producciones</h2>
+    <ul id="listaProducciones"></ul>
+
+    <h2>Asignar Actor</h2>
+    <input type="text" id="actorNombre" placeholder="Nombre actor">
+    <input type="text" id="tituloAsignar" placeholder="Título producción">
+    <button id="btnAsignar">Asignar Actor</button>
+
+    <h2>Asignar Director</h2>
+    <input type="text" id="directorNombre" placeholder="Nombre director">
+    <input type="text" id="tituloDirector" placeholder="Título producción">
+    <button id="btnDirector">Asignar Director</button>
+
+    <h2>Desasignar Actor</h2>
+    <input type="text" id="actorEliminar" placeholder="Nombre actor">
+    <input type="text" id="tituloEliminarActor" placeholder="Título producción">
+    <button id="btnDesasignar">Desasignar Actor</button>
+
+    <div id="mensaje"></div>
+
+    <script type="module" src="./index.js"></script>
+</body>
+</html>
